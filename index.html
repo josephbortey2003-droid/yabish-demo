@@ -1,0 +1,528 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex, nofollow">
+<title>Yabish | Podiatry, nail salon &amp; spa in Accra</title>
+<meta name="description" content="Yabish Podiatry Suite (Okponglo) and nail salon (La-Bawaleshi Rd, East Legon). Fungal nails, ingrown toenails, corns, cracked heels, toenail reconstruction and medical dry pedicure. Book on WhatsApp.">
+<meta name="color-scheme" content="light only">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Onest:wght@300;400;500;600&display=swap" rel="stylesheet">
+<style>
+:root{--cr:#f1eee7;--sd:#e3dccf;--tp:#7d7669;--ol:#575043;--ink:#2f2b25;--wh:#fbfaf6;--ln:#cfc6b6;--nail:#e9cfc2;
+--grain:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3CfeColorMatrix values='0 0 0 0 .35 0 0 0 0 .3 0 0 0 0 .24 0 0 0 .09 0'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E")}
+*{box-sizing:border-box}html{scroll-behavior:smooth;-webkit-text-size-adjust:100%;color-scheme:light only}
+body{margin:0;background:var(--cr) var(--grain);color:var(--ink);font:400 17px/1.6 Onest,system-ui,sans-serif}
+img{max-width:100%;height:auto;display:block}
+a{color:inherit}
+.serif{font-family:"Instrument Serif",Georgia,serif;font-weight:400}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+.lab{font-size:12.5px;letter-spacing:.22em;text-transform:uppercase;color:var(--tp);font-weight:500}
+h2{font:400 clamp(40px,5.4vw,72px)/1.02 "Instrument Serif",Georgia,serif;color:var(--ol);margin:.25em 0 .35em;letter-spacing:-.01em}
+h2 em,h1 em{font-style:italic;color:var(--tp)}
+.btn{display:inline-flex;align-items:center;gap:.6em;background:var(--ol);color:var(--wh);text-decoration:none;border:0;border-radius:999px;padding:16px 28px;font:500 16px Onest,sans-serif;cursor:pointer;transition:background .25s,transform .25s}
+.btn:hover{background:var(--ink);transform:translateY(-2px)}
+.btn svg{width:18px;height:18px}
+
+/* wordmark: the i is a fingertip with a nail, like their logo */
+.wm{display:inline-flex;align-items:flex-end;font:600 30px/1 Onest,sans-serif;letter-spacing:-.02em;color:var(--tp);text-decoration:none}
+.wm .fi{display:inline-block;position:relative;width:.25em;height:1em;margin:0 .07em;border:.055em solid currentColor;border-bottom:0;border-radius:.13em .13em 0 0}
+.wm .fi::after{content:"";position:absolute;left:50%;top:.05em;width:.1em;height:.24em;transform:translateX(-50%);border-radius:.06em .06em .03em .03em;background:currentColor}
+.wm small{display:block}
+.brand{display:flex;flex-direction:column;align-items:center;gap:5px;text-decoration:none}
+.brand .tg{font-size:9.5px;letter-spacing:.32em;color:var(--tp);text-transform:none;font-weight:500}
+
+/* top line: the logo tagline is the menu */
+.top{position:sticky;top:0;z-index:40;background:rgba(241,238,231,.88);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid rgba(125,118,105,.18)}
+.top .wrap{display:flex;align-items:center;justify-content:space-between;height:74px}
+.tl{display:flex;gap:0;align-items:center;font-size:13px;letter-spacing:.3em;color:var(--tp)}
+.tl a{text-decoration:none;padding:8px 14px;border-radius:99px;transition:background .2s,color .2s}
+.tl a:hover{background:var(--sd);color:var(--ol)}
+.tl i{font-style:normal;opacity:.5}
+.bk{font-size:15px;font-weight:500;color:var(--ol);text-decoration:none;border-bottom:1.5px solid var(--ol);padding-bottom:2px}
+.burger{display:none;background:none;border:0;width:44px;height:44px;cursor:pointer;color:var(--ol)}
+.burger span{display:block;width:24px;height:1.6px;background:currentColor;margin:6px auto;transition:transform .3s,opacity .3s}
+.drawer{position:fixed;inset:74px 0 auto 0;background:var(--cr) var(--grain);z-index:39;padding:26px 6vw 34px;display:none;flex-direction:column;gap:6px;border-bottom:1px solid var(--ln);box-shadow:0 30px 40px rgba(60,50,40,.12)}
+.drawer a{font:400 38px/1.25 "Instrument Serif",serif;color:var(--ol);text-decoration:none}
+.drawer a.sm{font:500 16px Onest,sans-serif;margin-top:14px}
+.open .drawer{display:flex}
+.open .burger span:nth-child(1){transform:translateY(7.6px) rotate(45deg)}
+.open .burger span:nth-child(2){opacity:0}
+.open .burger span:nth-child(3){transform:translateY(-7.6px) rotate(-45deg)}
+
+/* hero: sand card with the big rounded corner from their posts */
+.hero{padding:30px 0 70px}
+.card{position:relative;background:var(--sd) var(--grain);border-radius:150px 28px 28px 28px;display:grid;grid-template-columns:1.12fr .88fr;gap:40px;align-items:center;padding:70px 64px 64px 78px;overflow:hidden}
+h1{font:400 clamp(50px,6.6vw,96px)/.98 "Instrument Serif",Georgia,serif;color:var(--ol);margin:.28em 0 .32em;letter-spacing:-.015em}
+.lede{max-width:520px;font-size:18px;color:#4a443b;margin:0 0 30px}
+.rate{display:flex;align-items:center;gap:12px;margin-top:22px;font-size:14.5px;color:#5d564b}
+.rate b{font:400 30px/1 "Instrument Serif",serif;color:var(--ol)}
+.stars{color:#a08b64;letter-spacing:2px}
+.nailframe{position:relative;justify-self:center;width:min(390px,100%)}
+.nailframe .ph{aspect-ratio:3/4.15;border-radius:50% 50% 26px 26px/36% 36% 26px 26px;overflow:hidden;box-shadow:0 30px 60px -20px rgba(60,48,34,.45)}
+.nailframe .ph img{width:100%;height:100%;object-fit:cover;object-position:50% 30%}
+.nailframe::after{content:"";position:absolute;inset:-12px;border:1px solid rgba(87,80,67,.35);border-radius:50% 50% 34px 34px/36% 36% 34px 34px;pointer-events:none}
+.tag{position:absolute;left:-46px;bottom:56px;background:var(--wh);border-radius:14px;padding:12px 16px;font-size:13.5px;line-height:1.35;box-shadow:0 14px 30px -12px rgba(60,48,34,.35);color:var(--ol)}
+.tag b{display:block;font:400 21px/1.1 "Instrument Serif",serif}
+
+/* conditions: nail-shaped swatches, fungal is the big one */
+.cond{padding:40px 0 100px;position:relative}
+.cond .head{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:end;margin-bottom:46px}
+.cond .head p{margin:0 0 14px;color:#5d564b;max-width:470px}
+.cgrid{display:grid;grid-template-columns:1.05fr 1.95fr;gap:22px}
+.big{position:relative;border-radius:46% 46% 26px 26px/22% 22% 26px 26px;overflow:hidden;background:var(--ol);color:var(--wh);min-height:640px;display:flex;flex-direction:column;justify-content:flex-end}
+.big img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.62}
+.big .in{position:relative;padding:34px 34px 32px;background:linear-gradient(transparent,rgba(40,35,28,.92) 38%)}
+.big h3{font:400 44px/1 "Instrument Serif",serif;margin:0 0 12px}
+.big p{margin:0 0 18px;font-size:16px;color:#ebe5da}
+.sw{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+.s{background:var(--wh);border-radius:46% 46% 20px 20px/26% 26% 20px 20px;padding:0 0 24px;overflow:hidden;display:flex;flex-direction:column;border:1px solid rgba(125,118,105,.16);transition:transform .3s,box-shadow .3s}
+.s:hover{transform:translateY(-4px);box-shadow:0 24px 40px -22px rgba(60,48,34,.4)}
+.s .p{aspect-ratio:1/.82;overflow:hidden;background:var(--sd)}
+.s .p img{width:100%;height:100%;object-fit:cover}
+.s .p.txt{display:grid;place-items:center;background:var(--sd) var(--grain)}
+.s .p.txt .word{font:italic 400 clamp(24px,2.4vw,32px)/1.05 "Instrument Serif",serif;color:var(--tp);text-align:center;padding:30px 18px 0}
+.s h3{font:400 28px/1.05 "Instrument Serif",serif;color:var(--ol);margin:18px 22px 8px}
+.s p{margin:0 22px 14px;font-size:15px;line-height:1.5;color:#544e45;flex:1}
+.ask{margin:0 22px;align-self:flex-start;background:none;border:0;padding:0 0 2px;border-bottom:1px solid var(--tp);color:var(--ol);font:500 14.5px Onest,sans-serif;cursor:pointer}
+.big .ask{margin:0;color:var(--wh);border-color:#d8cdb9}
+.s.wide{grid-column:span 2;flex-direction:row;border-radius:20px 90px 90px 20px;padding:0}
+.s.wide .p{aspect-ratio:auto;width:44%;flex:none}
+.s.wide .bd{padding:28px 44px 26px 30px;display:flex;flex-direction:column}
+.s.wide h3{margin-top:4px}
+.footmark{position:absolute;right:2vw;top:30px;width:190px;opacity:.09;color:var(--ol);pointer-events:none}
+
+/* stories: years of trying vs sessions here */
+.stories{background:var(--ol) var(--grain);color:#efe9dd;padding:110px 0}
+.stories h2{color:var(--wh)}.stories h2 em{color:#cbbfa8}
+.stories .lab{color:#cbbfa8}
+.st{display:grid;grid-template-columns:330px 1fr;gap:50px;padding:46px 0;border-top:1px solid rgba(239,233,221,.2)}
+.st:last-of-type{border-bottom:1px solid rgba(239,233,221,.2)}
+.yrs{font:400 clamp(58px,7vw,92px)/.9 "Instrument Serif",serif;color:var(--wh)}
+.yrs small{display:block;font:400 14px/1.5 Onest,sans-serif;color:#cbbfa8;margin-top:10px;letter-spacing:.02em}
+.bar{position:relative;height:10px;border-radius:9px;background:rgba(239,233,221,.16);margin:8px 0 24px;overflow:hidden}
+.bar i{position:absolute;inset:0 auto 0 0;width:0;background:#b9ab90;border-radius:9px;transition:width 1.6s cubic-bezier(.2,.7,.2,1)}
+.bar b{position:absolute;right:0;top:0;bottom:0;width:0;background:var(--nail);border-radius:9px;transition:width .8s 1.4s}
+.in .bar i{width:var(--y)}.in .bar b{width:var(--s)}
+.bar b{left:calc(var(--y) + 8px);right:auto}
+.st blockquote{margin:0;font:400 clamp(23px,2.3vw,30px)/1.32 "Instrument Serif",serif;color:var(--wh)}
+.st cite{display:block;margin-top:14px;font:400 14px Onest,sans-serif;color:#cbbfa8;font-style:normal}
+.legend{display:flex;gap:26px;font-size:13.5px;color:#cbbfa8;margin:0 0 10px}
+.legend span::before{content:"";display:inline-block;width:22px;height:8px;border-radius:5px;background:#b9ab90;margin-right:8px;vertical-align:middle}
+.legend span+span::before{background:var(--nail);width:12px}
+.quick{margin-top:50px;display:flex;gap:26px;align-items:center;flex-wrap:wrap;font-size:15px;color:#e7dfd0}
+.quick q{font:italic 400 26px/1.3 "Instrument Serif",serif;color:var(--wh)}
+
+/* sterile pouch */
+.pouch{padding:120px 0;background:var(--cr) var(--grain)}
+.pgrid{display:grid;grid-template-columns:.95fr 1.05fr;gap:70px;align-items:center}
+.pk{position:relative;max-width:470px;margin:0 auto;padding-top:40px}
+.paper{position:relative;background:#fbfaf6;border-radius:6px;padding:70px 34px 34px;box-shadow:0 30px 60px -30px rgba(60,48,34,.5);background-image:repeating-linear-gradient(90deg,transparent 0 26px,rgba(125,118,105,.05) 26px 27px)}
+.paper::before{content:"";position:absolute;left:0;right:0;top:0;height:46px;background:repeating-linear-gradient(90deg,#e7e1d4 0 3px,#f4f1ea 3px 7px);border-bottom:1px dashed #b8ae9b}
+.flap{position:absolute;left:0;right:0;top:40px;height:110px;background:#efe9de;border-radius:6px 6px 0 0;transform-origin:top center;transform:rotateX(0deg);transition:transform 1.3s cubic-bezier(.3,.7,.2,1);box-shadow:0 2px 0 #d8cfbe;z-index:3;display:flex;align-items:center;justify-content:center;gap:12px;font:600 13px Onest,sans-serif;letter-spacing:.3em;color:#8c8270}
+.flap::after{content:"";position:absolute;left:0;right:0;bottom:-7px;height:8px;background:radial-gradient(circle at 5px -1px,transparent 5px,#efe9de 5.5px) 0 0/10px 8px repeat-x}
+.flap .dot{width:12px;height:12px;border-radius:50%;background:#9db1a0}
+.pk.peeled .flap{transform:translate(26px,-70px) rotate(-7deg)}
+.steps{list-style:none;margin:0;padding:0;counter-reset:s}
+.steps li{counter-increment:s;display:grid;grid-template-columns:46px 1fr;gap:12px;padding:16px 0;border-top:1px dashed #d6cdbb}
+.steps li:first-child{border-top:0}
+.steps li::before{content:counter(s);font:400 40px/1 "Instrument Serif",serif;color:var(--tp)}
+.steps b{display:block;font:500 16.5px Onest,sans-serif;color:var(--ol)}
+.steps span{font-size:15px;color:#5a5348}
+.pphotos{display:grid;grid-template-columns:1.25fr .75fr;gap:18px;align-items:end}
+.pphotos img{border-radius:18px;object-fit:cover;width:100%}
+.pphotos .a{aspect-ratio:3/4.1}.pphotos .b{aspect-ratio:3/4}
+.pouch .note{margin:26px 0 0;color:#5d564b;max-width:500px}
+
+/* first visit */
+.first{background:var(--sd) var(--grain);padding:100px 0;position:relative;overflow:hidden}
+.first .wrap{display:grid;grid-template-columns:.8fr 1.2fr;gap:70px;align-items:center}
+.first img{border-radius:240px 240px 22px 22px;aspect-ratio:3/3.6;object-fit:cover;width:100%}
+.first blockquote{margin:0;font:400 clamp(32px,3.6vw,50px)/1.14 "Instrument Serif",serif;color:var(--ol)}
+.first p{color:#5d564b;margin:22px 0 0}
+
+/* salon */
+.salon{padding:120px 0;position:relative;background:var(--wh);background-image:radial-gradient(rgba(125,118,105,.10) 1.2px,transparent 1.3px);background-size:26px 26px}
+.sgrid{display:grid;grid-template-columns:1.1fr .9fr;gap:70px;align-items:start}
+.sph{position:relative}
+.sph .m{border-radius:26px;aspect-ratio:3/3.7;object-fit:cover;width:84%}
+.sph .n{position:absolute;right:0;bottom:-40px;width:38%;border-radius:120px 120px 16px 16px;border:8px solid var(--wh);aspect-ratio:3/4.4;object-fit:cover}
+.menu{list-style:none;margin:28px 0 30px;padding:0}
+.menu li{display:flex;gap:18px;align-items:center;padding:16px 0;border-bottom:1px solid #e5dfd3}
+.menu .chip{width:22px;height:34px;flex:none;border-radius:11px 11px 6px 6px;box-shadow:inset 0 -6px 0 rgba(0,0,0,.06)}
+.menu b{font:400 26px/1.1 "Instrument Serif",serif;color:var(--ol);display:block}
+.menu span{font-size:14.5px;color:#6a6356}
+.extra{display:flex;gap:14px;flex-wrap:wrap;font-size:14.5px;color:#5d564b}
+.extra div{background:var(--cr);border-radius:14px;padding:12px 16px}
+
+/* two places, about 3 minutes apart */
+.places{padding:110px 0;background:var(--cr) var(--grain)}
+.route{display:grid;grid-template-columns:1fr 1fr;gap:28px;margin-top:22px}
+.strip{position:relative;height:120px;margin:34px 0 10px;border-radius:24px;background:var(--wh);background-image:linear-gradient(rgba(125,118,105,.07) 1px,transparent 1px),linear-gradient(90deg,rgba(125,118,105,.07) 1px,transparent 1px);background-size:30px 30px;border:1px solid rgba(125,118,105,.16)}
+.strip svg{position:absolute;inset:0;width:100%;height:100%}
+.strip .sp{position:absolute;top:50%;transform:translateY(-50%);display:flex;align-items:center;gap:10px;font:400 24px "Instrument Serif",serif;color:var(--ol)}
+.strip .sp i{width:34px;height:34px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--ol);display:grid;place-items:center;color:var(--wh);font-style:normal;font-size:16px}
+.strip .sp b{font-weight:400;background:var(--wh);padding:2px 8px;border-radius:8px}.strip .sp.a{left:3%}.strip .sp.b{right:3%;flex-direction:row-reverse}
+.strip .mid{position:absolute;left:50%;top:50%;transform:translate(-50%,-50%);background:var(--ol);color:var(--wh);border-radius:99px;padding:8px 16px;font-size:13.5px;white-space:nowrap}
+.pl{position:relative;background:var(--wh);border-radius:28px;overflow:hidden;border:1px solid rgba(125,118,105,.16)}
+.pl img{width:100%;aspect-ratio:16/10;object-fit:cover}
+.pl .bd{padding:26px 30px 30px}
+.pl .pin{z-index:2;position:absolute;top:18px;left:18px;width:42px;height:42px;border-radius:50% 50% 50% 0;transform:rotate(-45deg);background:var(--ol);display:grid;place-items:center;box-shadow:0 8px 16px rgba(40,34,26,.35)}
+.pl .pin i{transform:rotate(45deg);color:var(--wh);font:400 20px "Instrument Serif",serif;font-style:normal}
+.pl h3{font:400 36px/1.05 "Instrument Serif",serif;color:var(--ol);margin:0 0 8px}
+.pl p{margin:0 0 16px;color:#5d564b;font-size:15.5px}
+.pl a.t{font-weight:500;color:var(--ol)}
+
+/* appointment card */
+.book{padding:110px 0 130px;background:var(--sd) var(--grain)}
+.bgrid{display:grid;grid-template-columns:.85fr 1.15fr;gap:70px;align-items:start}
+.appt{background:var(--wh);border-radius:30px;padding:40px 40px 36px;box-shadow:0 40px 70px -40px rgba(60,48,34,.55);position:relative}
+.appt::before{content:"";position:absolute;left:40px;right:40px;top:0;height:6px;border-radius:0 0 6px 6px;background:var(--tp)}
+.appt .ah{display:flex;justify-content:space-between;align-items:flex-start;border-bottom:1px dashed #d6cdbb;padding-bottom:18px;margin-bottom:22px}
+.appt .ah .serif{font-size:34px;color:var(--ol);line-height:1.05}
+.appt label.l{display:block;font-size:12.5px;letter-spacing:.18em;text-transform:uppercase;color:var(--tp);font-weight:500;margin:20px 0 10px}
+.seg{display:flex;gap:8px;flex-wrap:wrap}
+.seg button,.chips button{border:1px solid #d3cab9;background:var(--wh);border-radius:99px;padding:10px 16px;font:400 15px Onest,sans-serif;color:var(--ol);cursor:pointer;transition:all .2s}
+.seg button.on,.chips button.on{background:var(--ol);border-color:var(--ol);color:var(--wh)}
+.chips{display:flex;gap:8px;flex-wrap:wrap}
+.appt input,.appt textarea{width:100%;border:0;border-bottom:1.5px solid #d3cab9;background:transparent;font:400 17px Onest,sans-serif;padding:10px 2px;color:var(--ink);outline:none}
+.appt input:focus,.appt textarea:focus{border-color:var(--ol)}
+.appt textarea{resize:vertical;min-height:54px}
+.row2{display:grid;grid-template-columns:1fr 1fr;gap:20px}
+.appt .btn{width:100%;justify-content:center;margin-top:28px}
+.appt .alt{text-align:center;font-size:14px;color:#6a6356;margin:14px 0 0}
+.book .side p{color:#4f493f}
+.book .side .num{font:400 44px/1 "Instrument Serif",serif;color:var(--ol);text-decoration:none;display:inline-block;margin:6px 0}
+
+footer{background:var(--ink);color:#cfc6b6;padding:56px 0 40px}
+footer .wrap{display:flex;justify-content:space-between;gap:30px;flex-wrap:wrap;align-items:flex-end}
+footer .wm{color:#e3dccf}
+footer a{color:#e3dccf}
+footer small{display:block;font-size:13.5px;margin-top:10px;opacity:.8}footer .fr{text-align:right}
+
+.mbar{display:none}
+.rv{opacity:0;transform:translateY(26px);transition:opacity .9s,transform .9s cubic-bezier(.2,.7,.2,1)}
+.rv.in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){.rv{opacity:1;transform:none;transition:none}.flap{transition:none}}
+
+@media (max-width:1000px){
+ .card{grid-template-columns:1fr;padding:56px 34px 44px;border-radius:90px 22px 22px 22px}
+ .nailframe{width:min(330px,86%);margin-top:10px}
+ .tag{left:-18px}
+ .cond .head,.pgrid,.first .wrap,.sgrid,.bgrid{grid-template-columns:1fr;gap:40px}
+ .cgrid{grid-template-columns:1fr}
+ .big{min-height:540px}
+ .st{grid-template-columns:1fr;gap:16px}
+ .route{grid-template-columns:1fr;gap:22px}
+ .strip .sp{font-size:19px}.strip .mid{font-size:12px;padding:6px 11px;top:22%}
+}
+@media (max-width:760px){
+ body{font-size:16px}
+ .tl,.top .bk{display:none}.burger{display:block}
+ .top .wrap{height:64px}.drawer{inset:64px 0 auto 0}
+ .wm{font-size:26px}
+ .hero{padding:16px 0 54px}
+ .card{padding:44px 24px 40px;border-radius:70px 20px 20px 20px}
+ h1{font-size:clamp(44px,12vw,58px)}
+ .lede{font-size:16.5px}
+ .sw{grid-template-columns:1fr 1fr;gap:14px}
+ .s h3{font-size:23px;margin:14px 14px 6px}.s p{margin:0 14px 12px;font-size:14px}.ask{margin:0 14px}
+ .s.wide{grid-column:span 2;flex-direction:column;border-radius:46% 46% 20px 20px/14% 14% 20px 20px}
+ .s.wide .p{width:100%;aspect-ratio:16/10}.s.wide .bd{padding:0 0 4px}.s.wide .lab{margin:16px 14px 0}
+ .stories,.pouch,.first,.salon,.places,.book{padding:80px 0}
+ .paper{padding:66px 22px 24px}
+ .sph .m{width:86%}
+ .appt{padding:34px 22px 28px}.row2{grid-template-columns:1fr}
+ .mbar{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:50;background:var(--ol);color:var(--wh);border-radius:99px;padding:15px 20px;justify-content:center;gap:10px;text-decoration:none;font-weight:500;box-shadow:0 14px 30px -10px rgba(40,34,26,.6);transform:translateY(120%);transition:transform .4s}
+ .mbar.show{transform:none}
+ footer{padding-bottom:96px}footer .fr{text-align:left}
+}
+@media (max-width:420px){.sw{grid-template-columns:1fr}.s.wide{grid-column:auto}}
+</style>
+<style>body{margin:0}</style>
+</head>
+<body>
+
+<header class="top" id="top">
+ <div class="wrap">
+  <a class="brand" href="#top" aria-label="Yabish home"><span class="wm">Yab<span class="fi"></span>sh</span></a>
+  <nav class="tl" aria-label="Main"><a href="#treat">Podiatry</a><i>|</i><a href="#salon">Salon</a><i>|</i><a href="#pedi">Spa</a></nav>
+  <a class="bk" href="#book">Book a visit</a>
+  <button class="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
+ </div>
+ <nav class="drawer" aria-label="Mobile">
+  <a href="#treat">Podiatry</a><a href="#salon">Salon</a><a href="#pedi">Spa</a><a href="#places">Find us</a><a href="#book">Book a visit</a>
+  <a class="sm" href="tel:+233558122590">Call 055 812 2590</a>
+ </nav>
+</header>
+
+<main>
+<section class="hero">
+ <div class="wrap">
+  <div class="card">
+   <div>
+    <div class="lab">Private Podiatry Suite · Okponglo, Accra</div>
+    <h1>For feet that deserve specialist care, <em>not just polish.</em></h1>
+    <p class="lede">Fungal nails, ingrown toenails, corns, cracked heels and damaged toenails, treated with sterile medical tools. And beautiful nails at our salon in East Legon.</p>
+    <a class="btn" href="#book">Book a foot assessment <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+    <div class="rate"><b>4.9</b><span class="stars">★★★★★</span><span>305 Google reviews</span></div>
+   </div>
+   <div class="nailframe">
+    <div class="ph"><img src="img/hero.webp" alt="Yabish podiatrist in a sterile gown, mask and gloves treating a foot" width="845" height="1500"></div>
+    <div class="tag"><b>By appointment</b>at the podiatry suite</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="cond" id="treat">
+ <svg class="footmark" viewBox="0 0 120 220" fill="none" stroke="currentColor" stroke-width="2"><path d="M60 214c-26 0-36-22-34-52 2-26 14-38 12-70-1-20 4-34 22-36 18 2 26 18 24 44-2 30 10 46 10 74 0 26-12 40-34 40z"/><ellipse cx="38" cy="22" rx="11" ry="14"/><ellipse cx="60" cy="12" rx="8" ry="10"/><ellipse cx="77" cy="16" rx="7" ry="9"/><ellipse cx="91" cy="26" rx="6" ry="8"/><ellipse cx="101" cy="40" rx="5" ry="7"/></svg>
+ <div class="wrap">
+  <div class="head rv">
+   <div><div class="lab">Podiatry</div><h2>What is bothering <em>your feet?</em></h2></div>
+   <p>Pain, skin problems, nail changes or trouble walking are not normal. Pick what sounds like you and ask us about it. We treat the cause, not just the look.</p>
+  </div>
+  <div class="cgrid">
+   <article class="big rv">
+    <img src="img/redlight.webp" alt="Foot resting in a red light treatment device" loading="lazy" width="720" height="1075">
+    <div class="in">
+     <div class="lab" style="color:#d8cdb9">Most asked about</div>
+     <h3>Fungal nail</h3>
+     <p>Treated without oral medication or surgery, using a pain-free alternative treatment and a home-care plan you follow daily. Many of our reviews are from people who had it for years.</p>
+     <button class="ask" data-c="Fungal nail">Ask about fungal nail →</button>
+    </div>
+   </article>
+   <div class="sw">
+    <article class="s rv">
+     <div class="p"><img src="img/brace.webp" alt="Toenail with a thin correction brace" loading="lazy" width="1077" height="1077"></div>
+     <h3>Ingrown toenail</h3>
+     <p>Nail bracing: a small system sits on the nail and slowly corrects how it grows. No surgery.</p>
+     <button class="ask" data-c="Ingrown toenail">Ask about this →</button>
+    </article>
+    <article class="s rv">
+     <div class="p"><img src="img/magnifier.webp" alt="Foot treated under a magnifying lamp" loading="lazy" width="802" height="1424"></div>
+     <h3>Corns</h3>
+     <p>A pedicure is not corn removal. We remove the root, pain-free and with no bleeding, and find out why it keeps coming back.</p>
+     <button class="ask" data-c="Corn">Ask about this →</button>
+    </article>
+    <article class="s rv">
+     <div class="p"><img src="img/restored.webp" alt="A smooth reconstructed big toenail" loading="lazy" width="810" height="1434"></div>
+     <h3>Damaged toenail</h3>
+     <p>Toenail reconstruction (onychoplasty) after a proper assessment. It covers the nail bed safely while your nail grows back.</p>
+     <button class="ask" data-c="Damaged toenail">Ask about this →</button>
+    </article>
+    <article class="s wide rv" id="pedi">
+     <div class="p"><img src="img/chair.webp" alt="Treatment chair and magnifying lamp in the suite" loading="lazy" width="844" height="1500" style="object-position:50% 60%"></div>
+     <div class="bd">
+      <div class="lab">Spa · Medical-grade dry pedicure</div>
+      <h3>Cracked &amp; dry heels</h3>
+      <p>Dry heels are not just a moisture problem. Our dry pedicure has no soaking and no shortcuts, just sterile tools, expert care and soft results that last. We also treat stubborn calluses.</p>
+      <button class="ask" data-c="Cracked heels / dry pedicure">Ask about this →</button>
+     </div>
+    </article>
+    <article class="s rv">
+     <div class="p txt"><span class="word">Onycho&shy;gryphosis</span></div>
+     <h3>Thick “ram’s horn” nail</h3>
+     <p>It starts small, then turns painful. Please don’t cut it at home with a razor or scissors. It is treatable with sterile podiatry tools.</p>
+     <button class="ask" data-c="Thick nail">Ask about this →</button>
+    </article>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="stories">
+ <div class="wrap">
+  <div class="lab rv">From our Google reviews</div>
+  <h2 class="rv">Years of trying. <em>A few sessions here.</em></h2>
+  <div class="legend rv"><span>Time spent trying elsewhere</span><span>Sessions at Yabish</span></div>
+  <div class="st rv">
+   <div class="yrs">2 years<small>3 doctors, 2 countries, then 7 sessions</small></div>
+   <div><div class="bar" style="--y:20%;--s:7%"><i></i><b></b></div>
+    <blockquote>“I’ve been to 3 different doctors in 2 countries but it didn’t fix my problem. After 7 sessions, my finger nail is fully restored!”</blockquote><cite>Belle J, Google review</cite></div>
+  </div>
+  <div class="st rv">
+   <div class="yrs">10 years<small>of nail dystrophy, then a few sessions</small></div>
+   <div><div class="bar" style="--y:calc(100% - 60px);--s:44px"><i></i><b></b></div>
+    <blockquote>“After 10years of severe nail dystrophy and failed treatment from physicians and dermatologist, my nails are now fully restored after a few sessions.”</blockquote><cite>Hajia Physical, Google review</cite></div>
+  </div>
+  <div class="st rv">
+   <div class="yrs">~10 years<small>of fungal infection, then one visit</small></div>
+   <div><div class="bar" style="--y:calc(100% - 30px);--s:14px"><i></i><b></b></div>
+    <blockquote>“My nails are finally growing beautifully after just one visit to the salon. Yabish is friendly and very caring and even texts occasionally to check up on my progress.”</blockquote><cite>Lois Boahemaa, Google review</cite></div>
+  </div>
+  <div class="quick rv"><q>Treatment took less than 20 min.</q><span>Sandra Agyemang, on her painful ingrown toenail</span></div>
+ </div>
+</section>
+
+<section class="pouch">
+ <div class="wrap pgrid">
+  <div class="pk" id="pk">
+   <div class="flap"><span class="dot"></span>STERILE</div>
+   <div class="paper">
+    <ol class="steps">
+     <li><div><b>Deep cleaning</b><span>All tools are washed with antibacterial soap and distilled water.</span></div></li>
+     <li><div><b>Disinfection</b><span>Tools soak in a high-level disinfectant to kill bacteria and viruses.</span></div></li>
+     <li><div><b>Sterilisation</b><span>Hospital-grade autoclave, using high-pressure steam.</span></div></li>
+     <li><div><b>Sealed and stored</b><span>Each tool is packed on its own and stays sealed until your appointment.</span></div></li>
+    </ol>
+   </div>
+  </div>
+  <div class="rv">
+   <div class="lab">Hygiene</div>
+   <h2>Your safety is <em>sealed in a pouch.</em></h2>
+   <div class="pphotos">
+    <img class="a" src="img/autoclave.webp" alt="Sealed tool pouches inside the autoclave" loading="lazy" width="846" height="1500">
+    <img class="b" src="img/tools.webp" alt="Sterile podiatry tools on a steel tray" loading="lazy" width="1125" height="1500">
+   </div>
+   <p class="note">Every visit goes through these four steps. Clients notice it too: “Luxury and impeccable hygiene and outstanding attention to details.” (Sandra A.)</p>
+  </div>
+ </div>
+</section>
+
+<section class="first">
+ <div class="wrap">
+  <img class="rv" src="img/suite.webp" alt="The quiet treatment room at the podiatry suite" loading="lazy" width="846" height="1500">
+  <div class="rv">
+   <div class="lab">Your first visit</div>
+   <blockquote>“Nervous about your first podiatrist visit? Don’t be. It’s just a chat, a quick foot check, and a plan to get you walking pain-free.”</blockquote>
+   <p>No judgement, no pressure. The suite in Okponglo is private and works strictly by appointment, so you are the only one being seen.</p>
+  </div>
+ </div>
+</section>
+
+<section class="salon" id="salon">
+ <div class="wrap sgrid">
+  <div class="sph rv">
+   <img class="m" src="img/almond.webp" alt="Soft almond nails with a white French tip" loading="lazy" width="1125" height="1500">
+   <img class="n" src="img/french.webp" alt="Pink nails with a blue French tip" loading="lazy" width="640" height="1136">
+  </div>
+  <div class="rv">
+   <div class="lab">The salon · East Legon</div>
+   <h2>And when your nails <em>just need love.</em></h2>
+   <ul class="menu">
+    <li><span class="chip" style="background:#e9cfc2"></span><div><b>BIAB</b><span>Builder gel on your natural nails</span></div></li>
+    <li><span class="chip" style="background:#f2e6dc"></span><div><b>Gel-X</b><span>Soft gel extensions</span></div></li>
+    <li><span class="chip" style="background:#fbf8f2;border:1px solid #e2dacb"></span><div><b>Acrylic &amp; French</b><span>Classic sets and French tips</span></div></li>
+    <li><span class="chip" style="background:#c9a48c"></span><div><b>Gel manicure &amp; nail art</b><span>“Nail art 10/10 exactly what I wanted!” (Gabriella L.)</span></div></li>
+    <li><span class="chip" style="background:#a57d68"></span><div><b>Pedicures</b><span>From the fruity gelata pedicure to the medical dry pedicure</span></div></li>
+   </ul>
+   <div class="extra">
+    <div><b>House calls</b> in Accra, ask us</div>
+    <div><b>Training</b> for nail techs, ask us</div>
+   </div>
+  </div>
+ </div>
+</section>
+
+<section class="places" id="places">
+ <div class="wrap">
+  <div class="lab rv">Two places, close together</div>
+  <h2 class="rv">Treatment in Okponglo, <em>nails in East Legon.</em></h2>
+  <div class="strip rv" aria-hidden="true">
+   <svg viewBox="0 0 1000 120" preserveAspectRatio="none"><path d="M40 70 C 220 10, 360 120, 520 64 S 820 20, 960 66" stroke="#7d7669" stroke-width="2.2" stroke-dasharray="1 10" stroke-linecap="round" fill="none" vector-effect="non-scaling-stroke"/></svg>
+   <span class="sp a"><i></i><b>Okponglo</b></span><span class="mid">about 3 minutes apart</span><span class="sp b"><i></i><b>East Legon</b></span>
+  </div>
+  <div class="route">
+   
+   <article class="pl rv">
+    <span class="pin"><i>1</i></span>
+    <img src="img/lamp.webp" alt="Examination light in the podiatry suite" loading="lazy" width="846" height="1500" style="object-position:50% 35%">
+    <div class="bd">
+     <div class="lab">Podiatry Suite</div>
+     <h3>Okponglo, Accra</h3>
+     <p>Foot and nail treatments. Strictly by appointment. We send you the exact location when you book.</p>
+     <a class="t" href="#book">Book the suite →</a>
+    </div>
+   </article>
+   <article class="pl rv">
+    <span class="pin"><i>2</i></span>
+    <img src="img/tray.webp" alt="Clean white table with a steel tray and flowers" loading="lazy" width="1133" height="1500" style="object-position:50% 55%">
+    <div class="bd">
+     <div class="lab">Nail salon</div>
+     <h3>9 La-Bawaleshi Rd, East Legon</h3>
+     <p>Manicures, pedicures, BIAB, Gel-X and nail art.</p>
+     <a class="t" href="https://www.google.com/maps/search/?api=1&query=Yabish+Nails+9+La-Bawaleshi+Rd+Accra" target="_blank" rel="noopener">Directions on Google Maps →</a>
+    </div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section class="book" id="book">
+ <div class="wrap bgrid">
+  <div class="side rv">
+   <div class="lab">Book a visit</div>
+   <h2>Fill the card, <em>we reply on WhatsApp.</em></h2>
+   <p>Tell us where and what. The card writes the message for you, so all you do is press send.</p>
+   <a class="num" href="tel:+233558122590">055 812 2590</a>
+   <p style="margin-top:4px">Or call 053 362 2587 · <a href="https://www.instagram.com/yabish_nails/" target="_blank" rel="noopener">@yabish_nails</a></p>
+  </div>
+  <form class="appt rv" id="appt" onsubmit="return false">
+   <div class="ah"><div><div class="lab">Appointment card</div><div class="serif">Book a visit</div></div><span class="wm" style="font-size:22px">Yab<span class="fi"></span>sh</span></div>
+   <label class="l">Where</label>
+   <div class="seg" id="where">
+    <button type="button" class="on" data-v="Podiatry Suite, Okponglo">Podiatry Suite</button>
+    <button type="button" data-v="Nail salon, East Legon">Nail salon</button>
+    <button type="button" data-v="House call in Accra">House call</button>
+   </div>
+   <label class="l">What for</label>
+   <div class="chips" id="what"></div>
+   <div class="row2">
+    <div><label class="l" for="nm">Your name</label><input id="nm" autocomplete="name" placeholder="Name"></div>
+    <div><label class="l" for="dy">Preferred day</label><input id="dy" type="date"></div>
+   </div>
+   <label class="l" for="nt">Anything we should know? (optional)</label>
+   <textarea id="nt" placeholder="e.g. how long you have had it"></textarea>
+   <button class="btn" id="send" type="button"><svg viewBox="0 0 24 24" fill="currentColor"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.3-.7-2.8-1.1-4.5-3.9-4.7-4.1-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5l.8 2c.1.2.1.4 0 .5l-.3.5-.4.4c-.1.1-.3.3-.1.6.2.3.8 1.3 1.7 2.1 1.2 1 2.1 1.3 2.4 1.5.3.1.5.1.6-.1l.9-1c.2-.3.4-.2.6-.1l1.9.9c.3.1.5.2.5.3.1.1.1.6-.1 1.2z"/></svg>Send on WhatsApp</button>
+   <p class="alt">Opens WhatsApp with your message ready. Nothing is sent until you press send.</p>
+  </form>
+ </div>
+</section>
+</main>
+
+<footer>
+ <div class="wrap">
+  <div><span class="wm">Yab<span class="fi"></span>sh</span><small>Podiatry | Salon | Spa · Okponglo &amp; East Legon, Accra</small></div>
+  <div class="fr" style="font-size:14.5px"><a href="tel:+233558122590">055 812 2590</a> · <a href="https://www.instagram.com/yabish_nails/" target="_blank" rel="noopener">Instagram</a><small>Photos from Yabish’s own Instagram.</small></div>
+ </div>
+</footer>
+<a class="mbar" id="mbar" href="#book">Book on WhatsApp</a>
+
+<script>
+(()=>{
+const top=document.getElementById('top'),bg=top.querySelector('.burger');
+bg.onclick=()=>{const o=top.classList.toggle('open');bg.setAttribute('aria-expanded',o)};
+top.querySelectorAll('.drawer a').forEach(a=>a.onclick=()=>{top.classList.remove('open');bg.setAttribute('aria-expanded',false)});
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.14});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+const pk=document.getElementById('pk');
+new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting)setTimeout(()=>pk.classList.add('peeled'),350)}),{threshold:.55}).observe(pk);
+const mb=document.getElementById('mbar'),hero=document.querySelector('.hero'),bk=document.getElementById('book');
+let heroOut=false,bookIn=false;const upd=()=>mb.classList.toggle('show',heroOut&&!bookIn);
+new IntersectionObserver(es=>{heroOut=!es[0].isIntersecting;upd()}).observe(hero);
+new IntersectionObserver(es=>{bookIn=es[0].isIntersecting;upd()},{threshold:.15}).observe(bk);
+const opts={'Podiatry Suite, Okponglo':['Fungal nail','Ingrown toenail','Corn','Damaged toenail','Thick nail','Cracked heels / dry pedicure','Not sure, assessment'],
+ 'Nail salon, East Legon':['BIAB','Gel-X','Acrylic / French','Gel manicure','Nail art','Pedicure'],
+ 'House call in Accra':['Manicure','Pedicure','Foot treatment','Not sure yet']};
+const where=document.getElementById('where'),what=document.getElementById('what');let W='Podiatry Suite, Okponglo',C=new Set();
+function draw(pre){what.innerHTML='';C=new Set(pre&&opts[W].includes(pre)?[pre]:[]);opts[W].forEach(o=>{const b=document.createElement('button');b.type='button';b.textContent=o;if(C.has(o))b.classList.add('on');b.onclick=()=>{b.classList.toggle('on');C.has(o)?C.delete(o):C.add(o)};what.appendChild(b)})}
+function setW(v,pre){W=v;where.querySelectorAll('button').forEach(b=>b.classList.toggle('on',b.dataset.v===v));draw(pre)}
+where.querySelectorAll('button').forEach(b=>b.onclick=()=>setW(b.dataset.v));draw();
+document.querySelectorAll('.ask').forEach(a=>a.onclick=()=>{setW('Podiatry Suite, Okponglo',a.dataset.c);bk.scrollIntoView({behavior:'smooth'})});
+document.getElementById('send').onclick=()=>{
+ const nm=document.getElementById('nm').value.trim(),dy=document.getElementById('dy').value,nt=document.getElementById('nt').value.trim();
+ let d='';if(dy){const x=new Date(dy+'T12:00');d=x.toLocaleDateString('en-GB',{weekday:'long',day:'numeric',month:'long'})}
+ const t=['Hello Yabish'+(nm?', my name is '+nm:'')+'. I would like to book an appointment.','Where: '+W,C.size?'For: '+[...C].join(', '):'',d?'Preferred day: '+d:'',nt?'Note: '+nt:''].filter(Boolean).join('\n');
+ window.open('https://wa.me/233558122590?text='+encodeURIComponent(t),'_blank','noopener');
+};
+})();
+</script>
+
+<!-- jb-credit -->
+<div class="jb-credit" style="all:revert;display:block;margin:0;padding:14px 16px calc(14px + env(safe-area-inset-bottom,0px));background:#111;color:#cfcfcf;font:500 13px/1.5 system-ui,-apple-system,Segoe UI,Arial,sans-serif;text-align:center;position:relative;z-index:1">Website designed by <b style="color:#fff;white-space:nowrap">Joseph Bortey</b> · <a href="tel:+233265768743" style="color:#fff;text-decoration:underline;white-space:nowrap">026 576 8743</a></div>
+<style>@media (max-width:760px){.jb-credit{padding-bottom:calc(84px + env(safe-area-inset-bottom,0px))!important}}</style>
+<img src="https://hits.sh/josephbortey2003-droid.github.io/yabish-demo.svg" alt="" width="1" height="1" style="position:absolute;width:1px;height:1px;opacity:0;pointer-events:none" referrerpolicy="no-referrer" loading="eager">
+</body>
+</html>
